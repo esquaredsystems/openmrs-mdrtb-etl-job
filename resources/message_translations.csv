@@ -383,6 +383,8 @@
 "mdrtb.eot.labTestsAfterSave","Smear results of months 1, 3 and 5 are shown here after the form is saved","Результаты микроскопии за 1, 3 и 5 месяцы будут показаны здесь после сохранения формы","Натиҷаҳои микроскопия барои моҳҳои 1, 3 ва 5 пас аз нигоҳ доштани варақа дар ин ҷо нишон дода мешаванд",""
 "mdrtb.eot.reason","Reason","Причина","Сабаб",""
 "mdrtb.eot.removedFromObservation","Removed from dispensary observation","Снято с диспансерного наблюдения","Аз назорати диспансерӣ бароварда шуд",""
+"mdrtb.eot.reportDots","End of Treatment (TB03)","Окончание лечения (ТБ03)","Анҷоми табобат (ТБ03)",""
+"mdrtb.eot.reportMdr","End of Treatment (TB03u)","Окончание лечения (ТБ03у)","Анҷоми табобат (ТБ03у)",""
 "mdrtb.eot.testNumber","Test No.","Номер","Рақам",""
 "mdrtb.eot.transferToGroup2Date","Date of transfer to group II","Дата перевода во II группу","Санаи гузаронидан ба гурӯҳи II",""
 "mdrtb.eot.transferToGroup3Date","Date of transfer to group III","Дата перевода в III группу","Санаи гузаронидан ба гурӯҳи III",""
